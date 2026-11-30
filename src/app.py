@@ -29,6 +29,7 @@ PAGE = """
     .card { max-width: 440px; margin: 40px auto; background: #fff; padding: 28px;
             border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
     h1 { margin-top: 0; font-size: 1.6rem; }
+    .instructions { color: #444; margin-bottom: 8px; }
     label { display: block; margin: 14px 0 4px; font-weight: bold; }
     input, select, button { width: 100%; padding: 10px; font-size: 1rem;
                             box-sizing: border-box; border: 1px solid #bbb; border-radius: 6px; }
@@ -41,8 +42,10 @@ PAGE = """
 <body>
   <div class="card">
     <h1>Simple Calculator</h1>
+    <p class="instructions">Enter two numbers, choose an operation, and click Calculate.
+       Your name is optional. Your input will be shown back to you with the result.</p>
     <form method="POST" action="/">
-      <label for="name">Your name</label>
+      <label for="name">Your name (optional)</label>
       <input type="text" id="name" name="name" value="{{ name }}" placeholder="e.g. Alex">
 
       <label for="num1">First number</label>
